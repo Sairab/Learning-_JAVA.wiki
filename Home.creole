@@ -21,19 +21,18 @@ public final class Scanner
 ## ** Class Methods**
 
 
-       **delimiter()** 
-        **hasNext()**
-** 	nextInt()**
- 	**nextInt(int radix)**
-** 	nextLine()**
-**	nextShort(int radix)**
-** 	radix()**
+      #  **delimiter()** 
+         # **hasNext()**
+ # ** 	nextInt()**
+ 	# **nextInt(int radix)**
+#  ** 	nextLine()**
+# **	nextShort(int radix)**
+ #   ** 	radix()**
 
-** 	reset()**
-** 	skip(Pattern pattern)**
-** 	skip(String pattern)**
+ #** reset()**
+#  ** 	skip(String pattern)**
 
 
-** 	useDelimiter(Pattern pattern)**
-**	useDelimiter(String pattern) 	useLocale(Locale locale)**
-**	useRadix(int radix)**
+ # ** 	useDelimiter(Pattern pattern)**
+# **	useDelimiter(String pattern) 	useLocale(Locale locale)**
+# **	useRadix(int radix)**
