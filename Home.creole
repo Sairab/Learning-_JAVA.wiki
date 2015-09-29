@@ -1,4 +1,4 @@
-Introduction
+
 
 ### 
 
@@ -8,7 +8,7 @@ Introduction
 
    # ** A Scanner is not safe for multithreaded use without external synchronization.**
 
-#  **Class declaration**
+# **Class declaration**
 
  Following is the declaration for java.util.Scanner class:
 
@@ -28,11 +28,8 @@ public final class Scanner
 #  ** 	nextLine()**
 # **	nextShort(int radix)**
  #   ** 	radix()**
-
  # ** reset()**
 #  ** 	skip(String pattern)**
-
-
  # ** 	useDelimiter(Pattern pattern)**
 # **	useDelimiter(String pattern) 	useLocale(Locale locale)**
 # **	useRadix(int radix)**
@@ -43,17 +40,17 @@ There are many classes used in java for consol input.
 
   # ** lang**
 
-   # **    math**
+   # **math**
 
- # **    applet**
+ #  **applet**
 
- # **    awt**
+ # **awt**
 
-# **    sql**
+# **sql**
 
-# **    io**
+# **io**
 
-# ** java.lang.math Class**
+# **java.lang.math Class**
 
 The java.lang.math class contains method for performing basic numeric operations such as the elementory exponential functions.
 
