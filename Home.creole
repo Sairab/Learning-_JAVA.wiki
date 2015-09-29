@@ -1,4 +1,4 @@
-# Java.util.Scanner 
+# **Java.util.Scanner **
 
 Java.util.Scanner class is a simple text scanner which can parse primitive type and string using regular expressions.
  Following are important points about Scanner. 
@@ -61,14 +61,14 @@ There are many classes used in java for consol input.
 
 **It contain classes which facilitate to perform mathematical operations like one of its class BitInteger contain methods likegcd,pow,subtract,mod,abs etc that makes programming more easier.**
 
-**Java.awt**
+****Java.awt****
 
 **It contains all classes for creating user interfaces and for painting graphics and images Some of its classes are :**
 ****Graphics****
 
 
 
-**Java .applet**
+****Java .applet****
 
 **It contains all of the classes necessary to create an applet and the classes an applet uses to communicate with its applet context.**
 
