@@ -2,11 +2,11 @@
 
 Java.util.Scanner class is a simple text scanner which can parse primitive type and string using regular expressions.
  Following are important points about Scanner. 
- # ** A Scanner breaks its input into tokens using a delimiter pattern, which by default matches whitespace.**
+ # **A Scanner breaks its input into tokens using a delimiter pattern, which by default matches whitespace.**
 
-   #  **A scanning operation may block waiting for input.**
+   # **A scanning operation may block waiting for input.**
 
-   # ** A Scanner is not safe for multithreaded use without external synchronization.**
+   # **A Scanner is not safe for multithreaded use without external synchronization.**
 
 # **Class declaration**
 
@@ -16,33 +16,31 @@ public final class Scanner
    extends Object
    implements Iterator<String>
 
+# **Class Methods**
 
 
-## ** Class Methods**
-
-
-      #  **delimiter()** 
+      # **delimiter()** 
          # **hasNext()**
- # ** 	nextInt()**
+ # **nextInt()**
  	# **nextInt(int radix)**
-#  ** 	nextLine()**
-# **	nextShort(int radix)**
- #   ** 	radix()**
- # ** reset()**
-#  ** 	skip(String pattern)**
- # ** 	useDelimiter(Pattern pattern)**
-# **	useDelimiter(String pattern) 	useLocale(Locale locale)**
-# **	useRadix(int radix)**
+# **nextLine()**
+# **nextShort(int radix)**
+ # **radix()**
+ # **reset()**
+# **skip(String pattern)**
+ # **useDelimiter(Pattern pattern)**
+# **useDelimiter(String pattern) 	
+# **useRadix(int radix)**
 
 
 
 There are many classes used in java for consol input.
 
-  # ** lang**
+  # **lang**
 
    # **math**
 
- #  **applet**
+ # **applet**
 
  # **awt**
 
