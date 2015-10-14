@@ -7,35 +7,43 @@ In two way string is created in java:
 1: using double quotes
 
 String = “Pakistan”
+
 2: using new keyword
 
 String  s = new String(Pakistan)
+
 String Example:
+
 public class StringExample{
+
 public static void main(String [] abc){
+
 String  s1 = “Pak”;
 
 String  s2 = new String(“Army”);
+
 System.out.println(s1);
+
 System.out.println(s2);
+
 }
 }
 
 Some functions of java String are
 
-Int length()
+Int length():    
 Use to return the length of string
 
-char charAt(int index)
+char charAt(int index):    
 return char value for particular index
 
-boolean contians(Charsequence s)
+boolean contians(Charsequence s):   
 return true or flas 
 
-String toLowerCase()
+String toLowerCase():    
 return string in lower case
 
-String toUpperCase()
+String toUpperCase():      
 return string in upper case
 
 What is Immutable?
@@ -43,7 +51,9 @@ What is Immutable?
 If an object can not change its state is called immutable after that it is constructed.It is particularly useful in concurrent application.Since they cannot change state .
 
 1: Do not provide setter methods methods that modify fields or objects .
+
 2: All fields of immutable class should be final.
+
 3: Object must be properly construct.
 
 What is Mutable?
@@ -57,8 +67,11 @@ public class change{
 public static void main (String abc[]) {
 
 String s1 = “Hello World”;
+
 System.out.println(s1);
+
 String  s1 = s1.toUpperCase();
+
 System.out.println();
 }
 } 
